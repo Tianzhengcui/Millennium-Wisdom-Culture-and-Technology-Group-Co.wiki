@@ -8,3 +8,7 @@ External opportunites that exist :
 To begin with, we might have co-workers, because we might not own an online encyclopedia on our own, but it might be a website that covered by other company. For example, wikipedia or minecraft might be an website or software that owned by google company, likewise, there might also be some companies or foundation ask us to design a online encyclopedia, so they can publish their advertisements on our website, and we will have co-workers.
 Also, our founding might be supported by government. As I remember, many decades ago, when China was a weak and poor country, the government had the desire of making its people become cultured, so the government gathered lots of scholars together to make the writing form of Chinese charaters become simplier. This was how the simplied Chinese was designed(There was a complex form before). So the government might has the desire or plan of culturing its people, and we might get foundation from the government.
 
+Stragety:
+Increase organic search traffic to our websites(include online dictionaries, or online encyclopedia) by 30%.
+Seal seven hundred thousands electronic dictionaries.
+
