@@ -12,3 +12,6 @@ Stragety:
 Increase organic search traffic to our websites(include online dictionaries, or online encyclopedia) by 30%.
 Seal seven hundred thousands electronic dictionaries.
 
+Slogan:
+Make literature clear and convient.
+
