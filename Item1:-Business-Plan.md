@@ -9,9 +9,10 @@ To begin with, we might have co-workers, because we might not own an online ency
 Also, our founding might be supported by government. As I remember, many decades ago, when China was a weak and poor country, the government had the desire of making its people become cultured, so the government gathered lots of scholars together to make the writing form of Chinese charaters become simplier. This was how the simplied Chinese was designed(There was a complex form before). So the government might has the desire or plan of culturing its people, and we might get foundation from the government.
 
 Stragety:
-Increase organic search traffic to our websites(include online dictionaries, or online encyclopedia) by 30%.
-Seal seven hundred thousands electronic dictionaries.
+Create an website, and have 50 million users.
+Sell seven hundred thousands electronic dictionaries.
+Open 50 retail shops in 3-5 years.
 
 Slogan:
-Make literature clear and convient.
+Make things become clear, efficient and easy.
 
