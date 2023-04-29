@@ -8,3 +8,6 @@ Our websites will coorporate with other technology companies(like NetEase) or cu
 
 **3.Be socially responsible:**
 Have a strong sense of being ethic and being responsible. Make sure our business practices and operations are ethical and align with the community's values. Respect the privacy of customers and other parties. Make sure products are safe and secure.
+
+**4.Producing reliable products:**
+This is mostly refering to our electric dictionary. To make sure this is reliable, we will test it frequently, chechking its database and functions, and whether it has bugs. We will also use realiable batteries, solid-state memory, and high-quality screens.
