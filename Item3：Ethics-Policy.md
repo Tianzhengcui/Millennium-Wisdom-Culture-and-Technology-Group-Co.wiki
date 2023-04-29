@@ -15,6 +15,8 @@ This is mostly refering to our electric dictionary. To make sure this is reliabl
 # Broads:
 Jack Ma: 
 ![image](https://user-images.githubusercontent.com/89529108/235302770-18d9d304-5f1a-4680-bed7-3e19ebbb6e11.png)
-Jack Ma Yun is a Chinese business magnate, investor and philanthropist. He is the co-founder of Alibaba Group, a multinational technology conglomerate. He has networth of 34.1 billion dollars in 2023, as the fifth wealthiest person in China. The reason why we choose him as part of our broad is because he was an English teacher, and he was also very pround of tha experience. So he might has his personal interest of investing our company as a company that marketing cultural and literecture products, and spreading English.
+Jack Ma Yun is a Chinese business magnate, investor and philanthropist. He is the co-founder of Alibaba Group, a multinational technology conglomerate. He has networth of 34.1 billion dollars in 2023, as the fifth wealthiest person in China. The reason why we choose him as part of our broad is because he was an English teacher, and he was also very pround of tha experience. He was also signed a company called Hangzhou Hope Translation Agency. So he might has his personal interest of investing our company as a company that marketing cultural and literecture products, and spreading English, because our company might has the same goal like when he built his translation agency. We are both trying to spreading cultural products and English.
+
+
 
 
