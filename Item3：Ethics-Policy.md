@@ -20,6 +20,7 @@ Jack Ma Yun is a Chinese business magnate, investor and philanthropist. He is th
 Robin Li:
 
 ![image](https://user-images.githubusercontent.com/89529108/235305825-fe807b9c-1c0c-4e80-ba5e-f945ac4f3f3a.png)
+
 Robin Li is a Chinese software engineer and billionaire entrepreneur. He is the founder of Baidu
 
 
