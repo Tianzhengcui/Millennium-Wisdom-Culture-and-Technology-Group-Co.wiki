@@ -4,3 +4,6 @@ Our algorithms are also applied to other prodcuts like online encyclopedia to he
 
 **2.Be beneficial to any parties:**
 Our websites will coorporate with other technology companies(like NetEase) or cultural bureaus to not only spreading cultural resources and literature resources, but also helping them for marketing. The primary goal of our company is to make resources becomes clear and convient, which is to benefit our customers, but we can also benefit other parties by coorporating. This reflect our desires to be beneficial to any parties.
+
+**Be socially responsible:**
+Have a strong sense of being ethic and being responsible. Make sure our business practices and operations are ethical and align with the community's values. Respect the privacy of customers and other parties. Make sure products are safe and secure.
