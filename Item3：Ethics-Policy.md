@@ -11,3 +11,9 @@ Have a strong sense of being ethic and being responsible. Make sure our business
 
 **4.Producing reliable products:**
 This is mostly refering to our electric dictionary. To make sure this is reliable, we will test it frequently, chechking its database and functions, and whether it has bugs. We will also use realiable batteries, solid-state memory, and high-quality screens.
+
+# Broads:
+Jack Ma: 
+![](https://space.bilibili.com/1741980439?spm_id_from=333.1007.0.0)
+
+
