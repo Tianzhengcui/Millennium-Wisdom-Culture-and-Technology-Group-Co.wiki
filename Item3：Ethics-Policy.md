@@ -14,6 +14,6 @@ This is mostly refering to our electric dictionary. To make sure this is reliabl
 
 # Broads:
 Jack Ma: 
-![](https://space.bilibili.com/1741980439?spm_id_from=333.1007.0.0)
+![image](https://user-images.githubusercontent.com/89529108/235302770-18d9d304-5f1a-4680-bed7-3e19ebbb6e11.png)
 
 
