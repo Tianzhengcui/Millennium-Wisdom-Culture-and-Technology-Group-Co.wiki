@@ -21,7 +21,9 @@ Robin Li:
 
 ![image](https://user-images.githubusercontent.com/89529108/235305825-fe807b9c-1c0c-4e80-ba5e-f945ac4f3f3a.png)
 
-Robin Li is a Chinese software engineer and billionaire entrepreneur. He is the founder of Baidu
+Robin Li is a Chinese software engineer and billionaire entrepreneur. He is the founder of Baidu, which is the first searching engine in China, just like google. As of March 2022, his net worth was estimated at US$8.5 billion. Li studied [information management] and computer science at the [University at Buffalo]. In 1996, he created [RankDex], the first web search engine with page-ranking and site-scoring algorithms. The reason why we choose he as our broad is because our company might also going to implement online encyclopedia like wikipedia to spread knowledge and resources, and to help them for marketing. Baidu as an example is good for cooperating with us, because in reality baidu also has its own online encyclopedia. (But assume that our company is built 10 or 20 years ago, when Baidu's encyclopedia might not been implemented, cooperating with them might be a good choice).
+
+
 
 
 
