@@ -12,6 +12,7 @@ Stragety:
 Create an website, and have 50 million users.
 Sell seven hundred thousands electronic dictionaries.
 Open 50 retail shops in 3-5 years.
+Become the best translation or encyclopedia website(has the most users account or page view volume) in a city of China(It should be the city where we launch the company).
 
 Slogan:
 Make things become clear, efficient and easy.
