@@ -15,5 +15,6 @@ This is mostly refering to our electric dictionary. To make sure this is reliabl
 # Broads:
 Jack Ma: 
 ![image](https://user-images.githubusercontent.com/89529108/235302770-18d9d304-5f1a-4680-bed7-3e19ebbb6e11.png)
+Jack Ma Yun is a Chinese business magnate, investor and philanthropist. He is the co-founder of Alibaba Group, a multinational technology conglomerate. 
 
 
