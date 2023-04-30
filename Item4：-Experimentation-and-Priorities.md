@@ -12,4 +12,11 @@ In order to create an experiment of examing the case of selling seven hundred th
 
 The term 'best website' is refering to either our website will have the most user account number or network traffic as translation or encyclopedia website in the next 5 years. There is also another possibility, which is both user account number and network traffic are not the best, but if we multiply these two numbers together, we will be get the highest volume among other translation or encyclopedia website. 
 
-The reason why 'In a city of China' was mentioned is because, assume our company was launched in Hayward, even though it supposed to be launched in China, the website will be marketing and advertising in Hayward. Assume this website will be popular in the whole country, it should be popular at Hayward first.
+The reason why 'In a city of China' was mentioned is because, assume our company was launched in Hayward, even though it supposed to be launched in China, the website will be marketing and advertising in Hayward. Assume this website will be popular in the whole country, it should be popular at Hayward first, but probally it could be popular at another city first, because there might be some reason like, we found that another city has better market, or other reasons that convient for our marketing. So part of our OKRs is to make it popular in a city first.
+
+In order to achieve this, we would like to use the same method that we used in the first OKR, which is by using questionnaries to examine the desires of using our website of our potential customers, and combine it with the voulme of targeted audience to predict our market size, and how well our goal is going to success. 
+
+There is also another idea to predict our future success, which is to check the increase of our network traffic and the number of our user account each week. Although the ultimate goal is to become the most popular website in a city, we don't need to know whether the increase of network traffic is from a specific area or not, because this is just a prediction. This is how we examine our goal of creating the most popular website in a city.
+
+
+
