@@ -11,9 +11,11 @@ Also, our founding might be supported by government. As I remember, many decades
 Teams:
 
 ![myphoto](https://user-images.githubusercontent.com/89529108/235358745-242efaef-41ea-41ed-b0ec-25a5ff0518d2.jpg)
+
 Tianzheng Cui is a computer science major student, who did an assignment that need to implement a data structure that similar to binary tree. That data structure can be used to contain English words, and to be used as a dictionary. By applying this data structure, the efficiency of searching English words will be super high. So he is going to design the algorithms that used for electric dictionaries and websites. His knowledge about computer science is his strength.
 
 ![image](https://user-images.githubusercontent.com/89529108/235360779-2cbec1f5-5593-4851-9627-922a3e840b60.png)
+
 Jackson Ma is a young English teacher who has best knwoldege of English literature in our team. He will use his knowledge to arrange electric dictionaries and to arrange translation and encyclopedia websites to make resources become clear and easy to understand.
 
 
