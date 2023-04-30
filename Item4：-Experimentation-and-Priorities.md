@@ -1,3 +1,4 @@
+# Experimentation:
 1.Create an website, and have 5 million users in 5 years. 
 
 In order to design an experiment to exame the goal of having 5 million users in 5 years, we would like to launch questionnaires to examine the desire and the demand of our potential customers(like students or researchers) to use translation or encyclopedia websites. Based on the result of these questionnaires(for example, the proportion of students who think they need to use translation or encyclopedia websites for their studying, and the proportion of students who think they are willing to pay for the membership), and the volume of our targeted audiences(the number students in our targeted marketing area or other potential customers), we can get the data of our market size, and the potential success of our website. This can examine our goal of having 5 million users in 5 years.
@@ -17,6 +18,16 @@ The reason why 'In a city of China' was mentioned is because, assume our company
 In order to achieve this, we would like to use the same method that we used in the first OKR, which is by using questionnaries to examine the desires of using our website of our potential customers, and combine it with the voulme of targeted audience to predict our market size, and how well our goal is going to success. 
 
 There is also another idea to predict our future success, which is to check the increase of our network traffic and the number of our user account each week. Although the ultimate goal is to become the most popular website in a city, we don't need to know whether the increase of network traffic is from a specific area or not, because this is just a prediction. This is how we examine our goal of creating the most popular website in a city.
+
+# Priorities:
+We will test our questionnaires first, because these are the easiest to test, and can be done in very early time. This questionnaires are also most strightforward with lowest cost to get the most important information about the market we need. So the method mentioned for the first OKR(also as part of methods in the fourth OKR) will has the highest priority. Next, we will test the method mentioned in the fourth OKR, which is to check network traffic. This is also easy to perform, but the reason why it doesn't have the highest priority is because we need to sell electric dictionaries first, to get more found and experience of manage digital resources to build the website. This is also can not be done at the very first time, because this is something that need to check for every week, so it will have the second priority. The experimentation with the lowest priority is the one that used in the second and third OKR, which is to sell products to middle and primary schools to predict the sales voulme. The reason why it has the lowest priority is because it is not easy to perform. We need to contact to schools first, and also collect data each week, which is not efficient to perform.
+
+
+
+
+
+
+
 
 
 
