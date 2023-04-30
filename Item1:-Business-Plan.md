@@ -14,9 +14,12 @@ Teams:
 
 Tianzheng Cui is a computer science major student, who did an assignment that need to implement a data structure that similar to binary tree. That data structure can be used to contain English words, and to be used as a dictionary. By applying this data structure, the efficiency of searching English words will be super high. So he is going to design the algorithms that used for electric dictionaries and websites. His knowledge about computer science is his strength.
 
+
 ![image](https://user-images.githubusercontent.com/89529108/235360779-2cbec1f5-5593-4851-9627-922a3e840b60.png)
 
-Jackson Ma is a young English teacher who has best knwoldege of English literature in our team. He will use his knowledge to arrange electric dictionaries and to arrange translation and encyclopedia websites to make resources become clear and easy to understand.
+Jackson Ma is a young English teacher who has best knwoldege of English literature in our team. He also has the best experience as an English teacher. He will use his knowledge to arrange electric dictionaries and to arrange translation and encyclopedia websites to make resources become clear and easy to understand. His understanding of literature and education is best in our team.
+
+
 
 
 
