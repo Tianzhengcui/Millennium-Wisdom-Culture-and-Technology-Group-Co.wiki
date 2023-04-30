@@ -28,9 +28,13 @@ Xiaohu Tang is a section chief of a mobile phone assembly factory. Our electric 
 
 
 Stragety:
-Create an website, and have 5 million users.
+
+**Marketing and selling electric dictionaries:**
 Sell seven hundred thousands electronic dictionaries.
 Open 50 retail shops in 5 years.
+
+**Marketing website**
+Create an website, and have 5 million users.
 Become the best translation or encyclopedia website(has the most users account or page view volume) in a city of China(It should be the city where we launch the company).
 
 Slogan:
