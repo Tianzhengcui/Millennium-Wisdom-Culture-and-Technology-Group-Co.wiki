@@ -20,6 +20,10 @@ Tianzheng Cui is a computer science major student, who did an assignment that ne
 Jackson Ma is a young English teacher who has best knwoldege of English literature in our team. He also has the best experience as an English teacher. He will use his knowledge to arrange electric dictionaries and to arrange translation and encyclopedia websites to make resources become clear and easy to understand. His understanding of literature and education is best in our team.
 
 
+![image](https://user-images.githubusercontent.com/89529108/235362482-4a3c4994-41c3-4988-80df-6e0370a36714.png)
+
+Xiaohu Tang is a section chief of a mobile phone assembly factory. Our electric dictionaries also need to assemble in a factory. He has the experience of working in assembly factory, so he would be familar of contacting with factories to help us to produce electric dictionaries.
+
 
 
 
